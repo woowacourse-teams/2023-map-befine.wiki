@@ -1,2 +1,1 @@
-© 2023 mapBeFine - All Rights Reserved.
-
+Copyright © 2023 woowacourse Project - MapBeFine
