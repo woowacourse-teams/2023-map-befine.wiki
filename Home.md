@@ -1,7 +1,7 @@
 
 
 ## Ground Rule
-- 팀 규칙
+- [팀 소개](https://github.com/woowacourse-teams/2023-map-befine/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - 깃허브 규칙
   - Git Branch 전략
   - GitHub 이슈 작성 가이드
