@@ -1,4 +1,5 @@
-<br>
+![최종로고](https://github.com/woowacourse-teams/2023-map-befine/assets/112045553/36ed1ddf-370e-4baa-8962-a31fd5fa590a)
+
 
 ## Ground Rule
 - [팀 소개](https://github.com/woowacourse-teams/2023-map-befine/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
