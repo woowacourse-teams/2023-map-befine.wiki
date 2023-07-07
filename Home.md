@@ -41,4 +41,4 @@
 <br>
 
 ## 데모 데이
-[괜찮을지도_1차_데모데이.pdf](https://github.com/woowacourse-teams/2023-map-befine/files/11981853/_1._.pdf)
+- [괜찮을지도_1차_데모데이.pdf](https://github.com/woowacourse-teams/2023-map-befine/files/11981853/_1._.pdf)
