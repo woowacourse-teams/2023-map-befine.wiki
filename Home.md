@@ -9,7 +9,7 @@
   - Git Branch 전략
   - GitHub 이슈 작성 가이드
   - GitHub PR 작성 가이드
-- 커밋 컨벤션
+- [커밋 컨벤션](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 코드 컨벤션
   - BE 컨벤션
   - FE 컨벤션
