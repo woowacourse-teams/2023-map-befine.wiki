@@ -20,7 +20,7 @@
   - [페르소나](https://github.com/woowacourse-teams/2023-map-befine/wiki/%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98)
   - [유저 시나리오 및 요구사항 도출](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EC%9C%A0%EC%A0%80-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EB%B0%8F-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%8F%84%EC%B6%9C)
   - [인수 조건](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EC%9D%B8%EC%88%98-%EC%A1%B0%EA%B1%B4)
-  - [기능 명세서](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C-(230705))
+  - [기능 명세서](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C-(230711))
   - 화면 설계서
   - 용어 정리
 
