@@ -6,7 +6,7 @@
 - [팀 소개](https://github.com/woowacourse-teams/2023-map-befine/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - [프로젝트 소개](https://github.com/woowacourse-teams/2023-map-befine/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 - 깃허브 규칙
-  - Git Branch 전략
+  - [Git Branch 전략](https://github.com/woowacourse-teams/2023-map-befine/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
   - GitHub 이슈 작성 가이드
   - GitHub PR 작성 가이드
 - [커밋 컨벤션](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
