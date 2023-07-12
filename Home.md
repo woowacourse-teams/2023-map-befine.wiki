@@ -29,7 +29,7 @@
 ## 개발 문서
   - 기술 스택 정의
   - API 설계 규칙
-  - API 명세서
+  - [API 명세서](https://github.com/woowacourse-teams/2023-map-befine/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
   - 환경 설정 가이드
 
 <br>
