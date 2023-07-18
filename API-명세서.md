@@ -119,7 +119,7 @@
           "address" : "핀 주소",
           "description" : "핀 설명",
           "latitude" : "핀 위도",
-          "longtitude" : "핀 경도"
+          "longitude" : "핀 경도"
         },
         {
           "id" : "핀 ID",
@@ -127,7 +127,7 @@
           "address" : "핀 주소",
           "description" : "핀 설명",
           "latitude" : "핀 위도",
-          "longtitude" : "핀 경도"
+          "longitude" : "핀 경도"
           }
         }
       ]
@@ -234,7 +234,7 @@
         "address" : "핀 주소",
         "description" : "핀 설명",
         "latitude" : "핀 위도",
-        "longtitude" : "핀 경도"
+        "longitude" : "핀 경도"
       },
       {
         "id" : "핀 ID", 
@@ -242,7 +242,7 @@
         "address" : "핀 주소",
         "description" : "핀 설명",
         "latitude" : "핀 위도",
-        "longtitude" : "핀 경도"
+        "longitude" : "핀 경도"
       }
     ]
     ```
@@ -268,7 +268,7 @@
       "address" : "핀 주소",
       "description" : "핀 설명",
       "latitude" : "핀 위도",
-      "longtitude" : "핀 경도",
+      "longitude" : "핀 경도",
       "updatedAt" : "2023-07-12" // 업데이트 일자
     }
     ```
@@ -288,7 +288,7 @@
       "address" : "핀 주소",
       "description" : "핀 설명",
       "latitude" : "핀 위도",
-      "longtitude" : "핀 경도"
+      "longitude" : "핀 경도"
     }
     ```
 
