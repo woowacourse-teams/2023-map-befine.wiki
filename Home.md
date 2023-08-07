@@ -5,10 +5,7 @@
 ## Ground Rule
 - [팀 소개](https://github.com/woowacourse-teams/2023-map-befine/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - [프로젝트 소개](https://github.com/woowacourse-teams/2023-map-befine/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
-- 깃허브 규칙
-  - [Git Branch 전략](https://github.com/woowacourse-teams/2023-map-befine/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
-  - GitHub 이슈 작성 가이드
-  - GitHub PR 작성 가이드
+- [Git Branch 전략](https://github.com/woowacourse-teams/2023-map-befine/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
 - [커밋 컨벤션](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 코드 컨벤션
   - [BE 컨벤션](https://github.com/woowacourse-teams/2023-map-befine/wiki/BE-%EC%BB%A8%EB%B2%A4%EC%85%98)
@@ -35,8 +32,7 @@
 <br>
 
 ## 운영 문서
-  - 회의록
-  - 트러블 슈팅
+  - [기술 블로그](https://map-befine-official.github.io/)
 
 <br>
 
