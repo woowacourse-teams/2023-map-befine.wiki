@@ -64,7 +64,7 @@
     
     ```jsx
     // BAD 👎
-    <Comp handleClick = {clickButton} />
+    <Comp onClick = {handleClick} />
     
     // GOOD 👍
     <Comp onClick = {onClick} />
