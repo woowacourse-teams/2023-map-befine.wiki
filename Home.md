@@ -27,7 +27,7 @@
   - API 설계 규칙
   - [API 명세서](https://github.com/woowacourse-teams/2023-map-befine/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
   - 환경 설정 가이드
-  - 인프라 구조
+  - [인프라 구조](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%A1%B0)
   - [ERD](https://github.com/woowacourse-teams/2023-map-befine/wiki/ERD)
 
 <br>
