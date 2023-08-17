@@ -29,7 +29,7 @@
   - 환경 설정 가이드
   - [인프라 구조](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%A1%B0)
   - [ERD](https://github.com/woowacourse-teams/2023-map-befine/wiki/ERD)
-
+  - [스타일링/전역상태 관리](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EB%B0%A9%EC%8B%9D-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
 <br>
 
 ## 운영 문서
