@@ -29,7 +29,7 @@
 
 - 다양한 톰캣 설정값에 따른 TPS 변화 비교하는 방식으로 결과 분석
 - 그러나 nGrinder의 테스트 세부 설정 및 요소들을 단시간에 파악하는 데 어려움을 겪음
-- ✅ [nGrinder 테스트 데이터]()
+- ✅ [nGrinder 테스트 데이터](https://yoondgu.notion.site/nGrinder-34e2612925674e05855f5941357d53b4?pvs=4)
 
 ### 2. jmeter 테스트 진행
 
