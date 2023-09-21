@@ -12,6 +12,7 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
@@ -38,12 +39,14 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         topic t1_0 
     where
@@ -52,6 +55,7 @@ Hibernate:
 
 Hibernate: 
     select
+        * 
     from
         pin p1_0 
     left join
@@ -64,6 +68,7 @@ Hibernate:
         p1_0.topic_id=?
 Hibernate: 
     select
+        * 
     from
         pin p1_0 
     left join
@@ -76,6 +81,7 @@ Hibernate:
         p1_0.topic_id=?
 Hibernate: 
     select
+        * 
     from
         pin p1_0 
     left join
@@ -108,12 +114,14 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         topic t1_0 
     left join
@@ -143,12 +151,14 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         topic t1_0 
     left join
@@ -188,12 +198,14 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         topic t1_0 
     left join
@@ -203,6 +215,7 @@ Hibernate:
         t1_0.id=?
 Hibernate: 
     select
+        * 
     from
         location l1_0 
     where
@@ -268,12 +281,14 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         pin p1_0 
     left join
@@ -311,6 +326,7 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
@@ -362,18 +378,21 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         topic c1_0 
     where
         c1_0.member_id=?
 Hibernate: 
     select
+        * 
     from
         permission t1_0 
     left join
@@ -386,6 +405,7 @@ Hibernate:
         t1_0.member_id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
@@ -425,18 +445,21 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         topic c1_0 
     where
         c1_0.member_id=?
 Hibernate: 
     select
+        * 
     from
         permission t1_0 
     left join
@@ -449,6 +472,7 @@ Hibernate:
         t1_0.member_id=?
 Hibernate: 
     select
+        * 
     from
         permission p1_0 
     join
@@ -486,18 +510,21 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         topic c1_0 
     where
         c1_0.member_id=?
 Hibernate: 
     select
+        * 
     from
         permission t1_0 
     left join
@@ -538,18 +565,21 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         member m1_0 
     where
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         topic c1_0 
     where
         c1_0.member_id=?
 Hibernate: 
     select
+        * 
     from
         permission t1_0 
     left join
