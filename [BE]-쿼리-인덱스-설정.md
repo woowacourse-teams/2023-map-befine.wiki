@@ -9,31 +9,31 @@ Hibernate:
         t1_0.last_pin_updated_at desc
 ```
 
-- 기준 데이터 : 100000개
+- 기준 데이터 : 99000개
+
+
+index | [Full Scan](#full-scan) | [(is_deleted)](#is_deleted) | [(last_pin_updated_at)](#last_pin_updated_at) | [(is_deleted, last_pin_updated_at)](#is_deletedlast_pin_updated_at)
+-- | -- | -- | -- | --
+duration | 0.126689s | 0.2327145s | 0.002079s | 0.0021435s
+cost | 10133 | 5648 | 10133 | 5648
+
 
 
 ### full scan  
 ![full scan](https://github.com/woowacourse-teams/2023-map-befine/assets/112045553/49223fdd-e542-4fca-ac24-0c923c76194c)
-- duration: 0.126689s
-- cost: 10133
-
 
 ## index 
 
 ### (is_deleted)
 ![is_deleted](https://github.com/woowacourse-teams/2023-map-befine/assets/112045553/d3f143ea-17f2-4377-a1da-6ccc67733493)
-- durantion: 0.2327145s
-- cost: 5648
 
 ### (last_pin_updated_at)
 ![last_pin_updated_at](https://github.com/woowacourse-teams/2023-map-befine/assets/112045553/039866c1-a0d9-4768-95ff-c8af136277dd)
-- duration: 0.002079s
-- cost: 10133
+
 
 ### (is_deleted,last_pin_updated_at)
 ![both](https://github.com/woowacourse-teams/2023-map-befine/assets/112045553/8c870861-4c5e-43a9-85e5-64f5e355556f)
-- duration: 0.0021435s
-- cost: 5648
+
 
 ## 근처 핀 목록 조회
 
