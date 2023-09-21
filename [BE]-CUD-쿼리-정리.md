@@ -51,8 +51,6 @@ Hibernate:
         topic t1_0 
     where
         t1_0.id in (?,?,?)
-	// in query에 대한 인덱스 여부 확인 및 적용 필요
-
 Hibernate: 
     select
         * 
@@ -333,6 +331,7 @@ Hibernate:
         m1_0.id=?
 Hibernate: 
     select
+        * 
     from
         pin_image p1_0 
     left join
