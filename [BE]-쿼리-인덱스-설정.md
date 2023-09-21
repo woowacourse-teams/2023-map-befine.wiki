@@ -17,6 +17,7 @@ index | [Full Scan](#full-scan) | [(is_deleted)](#is_deleted) | [(last_pin_updat
 duration | 0.126689s | 0.2327145s | 0.002079s | 0.0021435s
 cost | 10133 | 5648 | 10133 | 5648
 
+- duration과 cost 종합 고려, (is_deleted, last_pin_updated_at)로 선택
 
 
 ### full scan  
