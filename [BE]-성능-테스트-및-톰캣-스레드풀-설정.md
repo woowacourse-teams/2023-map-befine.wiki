@@ -48,7 +48,8 @@
 - nGrinder 테스트 시, 설정 값에 따른 Latency 변화는 크게 보이지 않았기 때문에 다른 요인 조사 및 개선 예정
 
 ![image](https://github.com/woowacourse-teams/2023-map-befine/assets/97426362/a49cda03-b89a-4b62-9048-750172a49094)
-![image](https://github.com/woowacourse-teams/2023-map-befine/assets/97426362/1ee8d291-77ed-4ad9-ae32-95eb65c8ea6a)
+<img width="1363" alt="image" src="https://github.com/woowacourse-teams/2023-map-befine/assets/97426362/7b5bec07-8694-4d99-b53d-4db034969b20">
+
 ## 결론
 
 추정한 목표 RPS를 충분히 만족하기 때문에 별도 톰캣 설정 개선이 필요하지 않다고 판단함.
