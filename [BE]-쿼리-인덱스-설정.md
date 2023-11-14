@@ -40,18 +40,22 @@ cost | 10133 | 5648 | 10133 | 5648
 
 ```java
 
-Hibernate: 
-    select
-    from
-        location l1_0 
-    where
-        (
-            6371000*acos((((cos(radians(?))*cos(radians(l1_0.latitude)))*cos((radians(l1_0.longitude)-radians(?))))+(sin(radians(?))*sin(radians(l1_0.latitude)))))
-        )<=?
+SELECT
+FROM Location
+WHERE ST_Contains(ST_Buffer(:coordinate, :distance), l.coordinate.coordinate)
 ```
+![image](https://github.com/woowacourse-teams/2023-map-befine/assets/97426362/ddaaa619-8178-4fda-bcd9-63d225aa51ca)
 
-- 인덱스 미설정
-- 공간 인덱스를 사용하기 위해선, 두 개의 좌표를 한 컬럼에 저장하는 별도의 데이터 타입(Point)으로 설정해주어야 함.
-- 현재 테이블 구조
-  - 위·경도 값을 별도로 저장
-- 마이그레이션 비용으로 인한 추후 도입 예정.
+- 공간 인덱스 적용
+- 기준 데이터 : 101,813 개
+
+### 공간 인덱스 적용 전
+- 1km 이내 (40건) - 0.20068475
+- 3km 이내 (300건) - 0.20049575
+### 공간 인덱스 적용 후
+- 1km 이내 (40건) - 0.00388475
+- 3km 이내 (300건) - 0.02058175
+
+최소 10배의 성능 향상 확인됨.
+
+![image](https://github.com/woowacourse-teams/2023-map-befine/assets/97426362/1785adb5-aa89-4844-a8fd-b347b322a010)
