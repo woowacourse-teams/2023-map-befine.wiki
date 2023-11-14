@@ -25,6 +25,7 @@
 ## 개발 문서
   - [기술 스택 정의](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%A0%95%EC%9D%98)
   - API 설계 규칙
+  - [API HTTP 응답코드 및 에러코드 명세](https://github.com/woowacourse-teams/2023-map-befine/wiki/API-HTTP-%EC%9D%91%EB%8B%B5%EC%BD%94%EB%93%9C-%EB%B0%8F-%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C-%EB%AA%85%EC%84%B8)
   - [API 명세서](https://github.com/woowacourse-teams/2023-map-befine/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
   - 환경 설정 가이드
   - [인프라 구조](https://github.com/woowacourse-teams/2023-map-befine/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%A1%B0)
